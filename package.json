@@ -1,0 +1,30 @@
+{
+  "name": "mangalamtales",
+  "version": "1.0.0",
+  "description": "MangalamTales - AI-Powered Wedding Planning Platform",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm start",
+    "client": "cd frontend && npm start",
+    "install-server": "cd backend && npm install",
+    "install-client": "cd frontend && npm install",
+    "install-all": "npm run install-server && npm run install-client",
+    "dev": "concurrently \"npm run dev-server\" \"npm run client\"",
+    "dev-server": "cd backend && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "wedding",
+    "planner",
+    "ai",
+    "marketplace"
+  ],
+  "author": "MangalamTales Team",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "mongodb": "^6.20.0"
+  }
+}
